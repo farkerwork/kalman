@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 7.4.2" type="baseline" client="gradle" dependencies="false" name="AGP (7.4.2)" variant="all" version="7.4.2">
+
+    <issue
+        id="ScopedStorage"
+        message="The Google Play store has a policy that limits usage of MANAGE_EXTERNAL_STORAGE"
+        errorLine1="    &lt;uses-permission android:name=&quot;android.permission.MANAGE_EXTERNAL_STORAGE&quot;/>"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="26"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 26 (current min is 19): `android.view.WindowManager.LayoutParams#TYPE_APPLICATION_OVERLAY`"
+        errorLine1="                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, // API 26+"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/app/FloatWindowManager.java"
+            line="147"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="SuspiciousIndentation"
+        message="The indentation string here is different from on the previous line (`&quot; &quot;` vs `\t`)"
+        errorLine1="   getpermission.ts(&quot;文件删除成功: &quot; + filePath);"
+        errorLine2="~~~">
+        <location
+            file="src/main/java/com/app/FileUtils.java"
+            line="17"
+            column="1"/>
+        <location
+            file="src/main/java/com/app/FileUtils.java"
+            line="15"
+            column="1"
+            message="Previous line indentation here"/>
+    </issue>
+
+    <issue
+        id="SuspiciousIndentation"
+        message="The indentation string here is different from on the previous line (`&quot; &quot;` vs `\t`)"
+        errorLine1="   getpermission.ts(&quot;删除失败，文件可能不存在或没有权限&quot;);"
+        errorLine2="~~~">
+        <location
+            file="src/main/java/com/app/FileUtils.java"
+            line="20"
+            column="1"/>
+        <location
+            file="src/main/java/com/app/FileUtils.java"
+            line="19"
+            column="1"
+            message="Previous line indentation here"/>
+    </issue>
+
+    <issue
+        id="SuspiciousIndentation"
+        message="The indentation string here is different from on the previous line (`&quot; &quot;` vs `\t`)"
+        errorLine1="   FloatWindowManager.init(this);"
+        errorLine2="~~~">
+        <location
+            file="src/main/java/com/app/MainActivity.java"
+            line="43"
+            column="1"/>
+        <location
+            file="src/main/java/com/app/MainActivity.java"
+            line="35"
+            column="1"
+            message="Previous line indentation here"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `resizeableActivity` is only used in API level 24 and higher (current min is 19)"
+        errorLine1="        android:resizeableActivity=&quot;true&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="35"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ProtectedPermissions"
+        message="Permission is only granted to system apps"
+        errorLine1="    &lt;uses-permission android:name=&quot;android.permission.WRITE_SETTINGS&quot;/>"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="14"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="RedundantLabel"
+        message="Redundant label can be removed"
+        errorLine1="            android:label=&quot;@string/app_name&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="39"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.core:core than 1.0.0 is available: 1.7.0"
+        errorLine1="    }"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="24"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ExpiredTargetSdkVersion"
+        message="Google Play requires that apps target API level 31 or higher.&#xA;"
+        errorLine1="        targetSdkVersion 26"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="10"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private static Context ctx; // 应用上下文"
+        errorLine2="            ~~~~~~">
+        <location
+            file="src/main/java/com/app/FloatWindowManager.java"
+            line="18"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private static View floatView; // 悬浮窗根视图"
+        errorLine2="            ~~~~~~">
+        <location
+            file="src/main/java/com/app/FloatWindowManager.java"
+            line="20"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private static Switch switchControl; // Switch控件引用"
+        errorLine2="            ~~~~~~">
+        <location
+            file="src/main/java/com/app/FloatWindowManager.java"
+            line="21"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private static TextView statusText; // 状态文本引用"
+        errorLine2="            ~~~~~~">
+        <location
+            file="src/main/java/com/app/FloatWindowManager.java"
+            line="22"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1=" public static Activity ckActivity = null;"
+        errorLine2="        ~~~~~~">
+        <location
+            file="src/main/java/com/app/getpermission.java"
+            line="20"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.layout.xuanfu` appears to be unused"
+        errorLine1="&lt;LinearLayout"
+        errorLine2="^">
+        <location
+            file="src/main/res/layout/xuanfu.xml"
+            line="2"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="IconLocation"
+        message="Found bitmap drawable `res/drawable/ic_launcher.png` in densityless folder">
+        <location
+            file="src/main/res/drawable/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            statusText.setText(&quot;状态: &quot; + message);"
+        errorLine2="                               ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/app/FloatWindowManager.java"
+            line="195"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;Button&quot;, should use `@string` resource"
+        errorLine1="  android:text=&quot;Button&quot;"
+        errorLine2="  ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/xuanfu.xml"
+            line="11"
+            column="3"/>
+    </issue>
+
+</issues>
